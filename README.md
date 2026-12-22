@@ -6,11 +6,11 @@ Grabwell is a free Mac app that saves video, sound, images and files from web pa
 
 ## Download
 
-**[Download Grabwell for Mac](https://github.com/perseus-sepahi/grabwell-app/releases/latest/download/Grabwell.dmg)** (free, about 3.5 MB)
+**[Download Grabwell for Mac](https://github.com/perseus-sepahi/grabwell-app/releases/latest/download/Grabwell.dmg)** (free, about 2.7 MB)
 
 Open the disk image and drag Grabwell into Applications. The app is signed with a Developer ID and notarized by Apple, so it opens without security warnings.
 
-- macOS 14 Sonoma or newer, on Apple silicon or Intel Macs
+- A Mac with Apple silicon and macOS 14 Sonoma or newer. On an Intel Mac, use [Grabwell 1.2.0](https://github.com/perseus-sepahi/grabwell-app/releases/tag/v1.2.0), the last version that runs there.
 - The Liquid Glass design appears on macOS 26 and newer
 
 ## What it does
@@ -27,7 +27,7 @@ Open the disk image and drag Grabwell into Applications. The app is signed with 
 
 ## First launch
 
-There is nothing to set up. Grabwell uses three open-source tools: **yt-dlp** finds and downloads media, **ffmpeg** joins video and audio and converts sound, and **Deno** runs the player scripts some large video sites need. The first time it opens, Grabwell installs the ones your Mac doesn't have, up to about 135 MB on Apple silicon or 150 MB on Intel, and checks each against its published checksum. Links you add meanwhile start when it's done. Working copies you already have, for example from Homebrew, are used instead.
+There is nothing to set up. Grabwell uses three open-source tools: **yt-dlp** finds and downloads media, **ffmpeg** joins video and audio and converts sound, and **Deno** runs the player scripts some large video sites need. The first time it opens, Grabwell installs the ones your Mac doesn't have, up to about 135 MB, and checks each against its published checksum. Links you add meanwhile start when it's done. Working copies you already have, for example from Homebrew, are used instead.
 
 To stop Grabwell installing tools at launch, use Settings › Tools. A download still fetches what it needs.
 
