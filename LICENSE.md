@@ -12,4 +12,4 @@ Grabwell is free software in the sense of free of charge. Its source code is not
 
 **No warranty.** Grabwell is provided "as is", without warranty of any kind, express or implied, including fitness for a particular purpose and non-infringement. In no event shall the author be liable for any claim, damages or other liability arising from the use of Grabwell.
 
-Grabwell works with separate open-source programs, listed in THIRD-PARTY-NOTICES.md. Those programs keep their own licences.
+Grabwell includes the open-source Sparkle update framework and works with separate open-source programs. All are listed in THIRD-PARTY-NOTICES.md and keep their own licences.

@@ -6,7 +6,7 @@ Grabwell is a free Mac app that saves video, sound, images and files from web pa
 
 ## Download
 
-**[Download Grabwell for Mac](https://github.com/perseus-sepahi/grabwell-app/releases/latest/download/Grabwell.dmg)** (free, about 3 MB)
+**[Download Grabwell for Mac](https://github.com/perseus-sepahi/grabwell-app/releases/latest/download/Grabwell.dmg)** (free, about 3.5 MB)
 
 Open the disk image and drag Grabwell into Applications. The app is signed with a Developer ID and notarized by Apple, so it opens without security warnings.
 
@@ -20,6 +20,7 @@ Open the disk image and drag Grabwell into Applications. The app is signed with 
 - **Images and files.** Opens the page, finds its images, sounds, videos, PDFs and other files, and lets you pick what to save. Images are saved at full size.
 - **Built-in browser.** Press play on a page and Grabwell catches the real link while it plays. Sign in to a site once in this browser, and downloads from that site use your login.
 - **Keeps working.** Sites change often. Grabwell updates its download engine by itself and retries with a newer one when a site stops working.
+- **Stays up to date.** New versions of Grabwell install by themselves when you quit.
 - **A real Mac app.** A download queue with progress, retry and resume, playlists, drag and drop, and notifications.
 
 ![Picking images and files from a page](docs/browser.jpg)
@@ -30,9 +31,21 @@ There is nothing to set up. Grabwell uses three open-source tools: **yt-dlp** fi
 
 To stop Grabwell installing tools at launch, use Settings › Tools. A download still fetches what it needs.
 
+## Updates
+
+From version 1.2.0, Grabwell updates itself. About once a day it looks for a new version, downloads it in the background and installs it when you quit, only if it carries Grabwell's own signature. Use Grabwell › Check for Updates… to check now, and Settings › General to turn automatic checks or installs off.
+
+Versions 1.1.0 and earlier can't update themselves. Download the latest version once and replace the old copy.
+
 ## Privacy
 
-Grabwell has no account, no analytics and no tracking. It connects only to the pages you open, to the official release pages of yt-dlp and Deno, and to a standalone ffmpeg build server, when it installs or updates those tools. Its notifications are shown locally by your Mac. Logins you make in its browser stay on your Mac. They are shared with the download engine only for the download you start, through a private file that is deleted afterwards.
+Grabwell has no account, no analytics and no tracking. It connects only to:
+
+- the pages you open;
+- the official release pages of yt-dlp and Deno, and a standalone ffmpeg build server, when it installs or updates those tools;
+- its own release page, about once a day, to look for a new version of Grabwell. This sends nothing about your Mac or your downloads, and you can turn it off in Settings › General.
+
+Its notifications are shown locally by your Mac. Logins you make in its browser stay on your Mac. They are shared with the download engine only for the download you start, through a private file that is deleted afterwards.
 
 ## Please use it fairly
 
@@ -44,6 +57,6 @@ Found a bug or a page that won't download? [Open an issue](https://github.com/pe
 
 ## Licence
 
-Grabwell is free to download and use. See [LICENSE.md](LICENSE.md) for the terms and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for the open-source tools it works with.
+Grabwell is free to download and use. See [LICENSE.md](LICENSE.md) for the terms and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for the open-source software it includes and works with.
 
 Made by Perseus Sepahi. More at [perseus-sepahi.github.io/software/grabwell](https://perseus-sepahi.github.io/software/grabwell/).
