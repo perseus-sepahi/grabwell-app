@@ -6,7 +6,7 @@ Grabwell is a free Mac app that saves video, sound, images and files from web pa
 
 ## Download
 
-**[Download Grabwell for Mac](https://github.com/perseus-sepahi/grabwell-app/releases/latest/download/Grabwell.dmg)** (free, about 4 MB)
+**[Download Grabwell for Mac](https://github.com/perseus-sepahi/grabwell-app/releases/latest/download/Grabwell.dmg)** (free, about 3 MB)
 
 Open the disk image and drag Grabwell into Applications. The app is signed with a Developer ID and notarized by Apple, so it opens without security warnings.
 
@@ -15,7 +15,7 @@ Open the disk image and drag Grabwell into Applications. The app is signed with 
 
 ## What it does
 
-- **Video.** Saves videos from more than 1,800 video and social media sites, in the quality you choose, as files that play in QuickTime.
+- **Video.** Saves videos from more than 1,800 video and social media sites, in the quality you choose, as files that play in QuickTime. On other pages, Grabwell opens the page out of sight, finds the main video and saves that.
 - **Audio.** Saves just the sound of any video, music or podcast link, as MP3, M4A, Opus, FLAC or WAV.
 - **Images and files.** Opens the page, finds its images, sounds, videos, PDFs and other files, and lets you pick what to save. Images are saved at full size.
 - **Built-in browser.** Press play on a page and Grabwell catches the real link while it plays. Sign in to a site once in this browser, and downloads from that site use your login.
@@ -26,11 +26,13 @@ Open the disk image and drag Grabwell into Applications. The app is signed with 
 
 ## First launch
 
-Grabwell uses two open-source tools: **yt-dlp** finds and downloads media, and **ffmpeg** joins video and audio and converts sound. On first launch Grabwell offers to install yt-dlp for you, about 37 MB. ffmpeg is optional and can be installed the same way from Settings › Tools. Grabwell also uses copies you already have, for example from Homebrew.
+There is nothing to set up. Grabwell uses three open-source tools: **yt-dlp** finds and downloads media, **ffmpeg** joins video and audio and converts sound, and **Deno** runs the player scripts some large video sites need. The first time it opens, Grabwell installs the ones your Mac doesn't have, up to about 135 MB on Apple silicon or 150 MB on Intel, and checks each against its published checksum. Links you add meanwhile start when it's done. Working copies you already have, for example from Homebrew, are used instead.
+
+To stop Grabwell installing tools at launch, use Settings › Tools. A download still fetches what it needs.
 
 ## Privacy
 
-Grabwell has no account, no analytics and no tracking. It connects only to the pages you open, and to the official release pages of yt-dlp and ffmpeg when it installs or updates them. Its notifications are shown locally by your Mac. Logins you make in its browser stay on your Mac. They are shared with the download engine only for the download you start, through a private file that is deleted afterwards.
+Grabwell has no account, no analytics and no tracking. It connects only to the pages you open, to the official release pages of yt-dlp and Deno, and to a standalone ffmpeg build server, when it installs or updates those tools. Its notifications are shown locally by your Mac. Logins you make in its browser stay on your Mac. They are shared with the download engine only for the download you start, through a private file that is deleted afterwards.
 
 ## Please use it fairly
 
